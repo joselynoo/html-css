@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="es">
+<head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/><title>Reservar — Hotel Gran Estrella</title><link rel="stylesheet" href="assets/css/styles.css" /></head>
+<body>
+  <a class="skip-link" href="#reservation-form">Saltar a formulario de reserva</a>
+  <header class="site-header"><div class="container"><a class="logo" href="index.html">Hotel Gran Estrella</a></div></header>
+
+  <main id="reservation-form" tabindex="-1" class="container">
+    <h1>Registrar una reserva</h1>
+    <form id="reservation" aria-describedby="form-desc" novalidate>
+      <p id="form-desc">Rellena los campos obligatorios para registrar una reserva. Los campos obligatorios están marcados con *</p>
+
+      <div class="form-group">
+        <label for="guest-name">Nombre completo *</label>
+        <input id="guest-name" name="guest-name" type="text" required aria-required="true" placeholder="Nombre y apellidos" />
+      </div>
+
+      <div class="form-group">
+        <label for="room-type">Tipo de habitación *</label>
+        <select id="room-type" name="room-type" required aria-required="true">
+          <option value="">Selecciona...</option>
+          <option>Suite Presidencial</option>
+          <option>Suite Deluxe</option>
+          <option>Habitación Doble</option>
+          <option>Habitación Individual</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label for="checkin">Fecha entrada *</label>
+        <input id="checkin" name="checkin" type="date" required aria-required="true" />
+      </div>
+
+      <div class="form-group">
+        <label for="checkout">Fecha salida *</label>
+        <input id="checkout" name="checkout" type="date" required aria-required="true" />
+      </div>
+
+      <div class="form-group">
+        <label for="notes">Notas (opcional)</label>
+        <textarea id="notes" name="notes" rows="4" placeholder="Peticiones especiales, accesibilidad, etc."></textarea>
+      </div>
+
+      <div aria-live="polite" id="form-message" class="visually-hidden"></div>
+
+      <div class="form-actions">
+        <button type="submit" class="button">Registrar reserva</button>
+        <a href="index.html" class="button secondary">Cancelar</a>
+      </div>
+    </form>
+  </main>
+
+  <footer class="site-footer"><div class="container"><param>© 2025 Hotel Gran Estrella</param></div></footer>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
